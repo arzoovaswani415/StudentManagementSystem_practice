@@ -1,0 +1,1 @@
+create table student(id int primary key Auto_increment,first_name varchar(20),last_name varchar(20),age int, email varchar(20) unique,phone_no int,created_at timestamp default current_timestamp,updated_at timestamp default current_timestamp,active_yn int default 1);
